@@ -1,0 +1,13 @@
+{
+  "tabs": {
+    "file": "Bestand",
+    "home": "Start"
+  },
+  "home": {
+    "general": "Algemeen",
+    "settings": "Instellingen",
+    "help": "Help",
+    "helpBtn": "Help",
+    "about": "Over"
+  }
+}

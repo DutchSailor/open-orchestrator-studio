@@ -1,0 +1,13 @@
+{
+  "tabs": {
+    "file": "File",
+    "home": "Home"
+  },
+  "home": {
+    "general": "General",
+    "settings": "Settings",
+    "help": "Help",
+    "helpBtn": "Help",
+    "about": "About"
+  }
+}

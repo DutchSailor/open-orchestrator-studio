@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tauri:*)",
+      "Bash(cargo check:*)",
+      "Bash(taskkill //F //IM \"open-orchestrator-studio.exe\")",
+      "Bash(gh api:*)",
+      "Bash(npx acpx:*)",
+      "Bash(npm install:*)",
+      "Bash(acpx claude:*)",
+      "Bash(gh repo:*)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "symitech-erpnext",
+    "freecad-mcp"
+  ]
+}

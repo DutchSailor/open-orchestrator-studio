@@ -1,0 +1,165 @@
+/* Session output styling — mimics Claude Code terminal appearance */
+
+.session-output {
+  padding: 16px;
+  font-family: "Cascadia Code", "JetBrains Mono", "Fira Code", monospace;
+  font-size: 12px;
+  line-height: 1.7;
+  color: #e2e2f0;
+}
+
+/* Scrollbar */
+.session-output::-webkit-scrollbar { width: 8px; }
+.session-output::-webkit-scrollbar-track { background: transparent; }
+.session-output::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.08); border-radius: 4px; }
+.session-output::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.15); }
+
+/* User prompt */
+.session-output .user-prompt {
+  margin: 16px 0 8px 0;
+  padding: 8px 12px;
+  background: rgba(96, 165, 250, 0.06);
+  border-left: 3px solid #60a5fa;
+  border-radius: 0 6px 6px 0;
+  color: #93c5fd;
+  font-weight: 600;
+  white-space: pre-wrap;
+}
+.session-output .prompt-icon {
+  color: #60a5fa;
+  margin-right: 6px;
+}
+
+/* Assistant text */
+.session-output .assistant-text {
+  margin: 6px 0;
+  padding: 2px 0;
+  color: #d1d5db;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+/* Tool call header */
+.session-output .tool-header {
+  margin: 12px 0 2px 0;
+  padding: 4px 10px;
+  background: rgba(251, 191, 36, 0.08);
+  border-left: 3px solid #f59e0b;
+  border-radius: 0 4px 4px 0;
+  color: #fbbf24;
+  font-weight: 600;
+  font-size: 11px;
+}
+.session-output .tool-icon {
+  color: #f59e0b;
+  margin-right: 4px;
+}
+
+/* Tool command (bash) */
+.session-output .tool-cmd {
+  margin: 2px 0 4px 12px;
+  padding: 4px 8px;
+  background: rgba(34, 211, 238, 0.05);
+  border-radius: 4px;
+  color: #67e8f9;
+  font-size: 11px;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+/* Tool result output */
+.session-output .tool-result {
+  margin: 2px 0 8px 12px;
+  padding: 4px 8px;
+  color: #9ca3af;
+  font-size: 11px;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  max-height: 300px;
+  overflow-y: auto;
+  border-left: 1px solid rgba(255,255,255,0.05);
+}
+
+/* Tool error output */
+.session-output .tool-error {
+  margin: 2px 0 8px 12px;
+  padding: 4px 8px;
+  color: #f87171;
+  font-size: 11px;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  background: rgba(248, 113, 113, 0.05);
+  border-left: 2px solid #f87171;
+  border-radius: 0 4px 4px 0;
+}
+
+/* ── Chat View ──────────────────────────────────────────────── */
+
+.session-output.chat-view {
+  font-family: "Segoe UI", -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+  padding: 20px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.session-output.chat-view .user-prompt {
+  margin: 20px 0 12px 0;
+  padding: 10px 16px;
+  background: rgba(99, 102, 241, 0.12);
+  border-left: none;
+  border-radius: 12px 12px 4px 12px;
+  color: #a5b4fc;
+  font-weight: 500;
+  font-family: "Segoe UI", -apple-system, sans-serif;
+  max-width: 85%;
+  margin-left: auto;
+}
+
+.session-output.chat-view .prompt-icon {
+  display: none;
+}
+
+.session-output.chat-view .assistant-text {
+  margin: 8px 0;
+  padding: 10px 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 12px 12px 12px 4px;
+  color: #d1d5db;
+  font-family: "Segoe UI", -apple-system, sans-serif;
+  max-width: 85%;
+}
+
+.session-output.chat-view .tool-header {
+  margin: 8px 0 2px 0;
+  padding: 4px 10px;
+  background: rgba(251, 191, 36, 0.06);
+  border-left: none;
+  border-radius: 6px;
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+.session-output.chat-view .tool-cmd {
+  margin: 2px 0 4px 0;
+  border-radius: 6px;
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+.session-output.chat-view .tool-result {
+  margin: 2px 0 8px 0;
+  border-left: none;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.02);
+  max-height: 200px;
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+.session-output.chat-view .tool-error {
+  margin: 2px 0 8px 0;
+  border-radius: 6px;
+}
